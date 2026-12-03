@@ -299,13 +299,7 @@ Prerequisites
 - MongoDB
 - Visual Studio Code
 
-1. Clone the Repository
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-cd Smart-Scrap-Management
-
-2. Backend Setup
+1. Backend Setup
 
 Open the backend folder:
 
@@ -319,7 +313,7 @@ Install dependencies:
 Run the backend:
 -python server.py
 
-3. Frontend Setup
+2. Frontend Setup
 Open another terminal:
 -cd frontend
 -npm install
