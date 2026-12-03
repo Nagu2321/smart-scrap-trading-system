@@ -1,0 +1,504 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "scrypt:32768:8:1$AXiKVaTcOCNm1BXS$94d9934934570d9c3eca54f0c386c4684cb5224b8f19f9a4cdd30b6318f5bff71fae8ce7be3dc226cb760d8ef92856b98bfcca5f5457d843e8ef5c8a1a0a3baa",
+      "role": "admin",
+      "createdAt": "2026-10-28T06:49:19.241850+00:00"
+    },
+    {
+      "id": 2,
+      "name": "Seller",
+      "email": "seller@gmail.com",
+      "password": "scrypt:32768:8:1$7fAUWXxEHibLFuBb$dabffff168f72d412cdee1a15c22b3982cc9d9f19cdec5215c4bab9477900cfeb5482c129afa67763254de583b0b6fd3a9aca38cb2b974d008a126b66fbdf780",
+      "role": "seller",
+      "createdAt": "2026-10-28T06:49:19.599170+00:00"
+    },
+    {
+      "id": 3,
+      "name": "Buyer",
+      "email": "buyer@gmail.com",
+      "password": "scrypt:32768:8:1$UocqYTlmzeETJ0i4$45027dee2177822ebd811b0ab4a7aebe669dd3b39ce15821b165a90aaa719342f8b20a44ee85a7781a814c3aa452776a385ca57f843f3e762d4d77306d1dad4b",
+      "role": "buyer",
+      "createdAt": "2026-10-28T06:49:19.954861+00:00"
+    },
+    {
+      "id": 4,
+      "name": "sampi",
+      "email": "sampi@gmail.com",
+      "password": "scrypt:32768:8:1$RpwXFr84Ffuvt1DE$81dd7d227a9a11a65fa66a7db7f32b0ff8ebdfd5c53d8eba8b2ed326a3e5fae4973e5a35d565676a007022cdcf332b01b1401f787d362c15390a8eb31ba36b08",
+      "role": "seller",
+      "createdAt": "2026-10-28T06:51:10.476991+00:00"
+    },
+    {
+      "id": 5,
+      "name": "nagu",
+      "email": "nagu@gmail.com",
+      "password": "scrypt:32768:8:1$sBjfSXAlHhRAYr7U$95bf752f0eff5a47fb7299a2561aee8ac1b2318022b58fb212743ebd3715945f6128f8ea1b0c59abb8ea11b4c92c40e6a7ff2f7d331037c376ebf4babe920ddf",
+      "role": "admin",
+      "createdAt": "2026-10-28T07:37:35.450822+00:00"
+    },
+    {
+      "id": 6,
+      "name": "chandu",
+      "email": "chandu@gmail.com",
+      "password": "scrypt:32768:8:1$NYDJmh5vTnoCTFpM$c6c2faf5d64a023433a18e557d040a99d6d1802222fb412b4eb79ad60fddbc571ff1bf58e089a9c570d4fd41ef9585f0fa2b3225ac47114b28615c22982986de",
+      "role": "buyer",
+      "createdAt": "2026-10-28T07:38:55.745825+00:00"
+    },
+    {
+      "id": 7,
+      "name": "Manu",
+      "email": "manu@gmail.com",
+      "password": "scrypt:32768:8:1$ueROAWK9NSXcC9rQ$3d3328eff4ef7e837c1650c6f433a57de5b90832e9d899a877a6f45e6cb6275efeaabf7150cb250b4b5af2f6632b5566e5992bb17bafb74349b70403d03a1f1b",
+      "role": "seller",
+      "createdAt": "2026-10-28T15:22:57.047246+00:00"
+    },
+    {
+      "id": 8,
+      "name": "Ambika",
+      "email": "ambi@gmail.com",
+      "password": "scrypt:32768:8:1$w4gNIoveR9EUbxfm$972fa06d5804f5fb967f8395a9fff30f6b2bc7f0837e6c45c6f1412156461b645ddeb89f6349e0c6b07cdadff49496fcb2165cc70346a2266ca9278e920f96af",
+      "role": "buyer",
+      "createdAt": "2026-10-28T15:29:07.877830+00:00"
+    }
+  ],
+  "listings": [
+    {
+      "id": 1,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666466-c1c95a.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.477293+00:00"
+    },
+    {
+      "id": 2,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666468-74e43c.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.505367+00:00"
+    },
+    {
+      "id": 3,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666476-f4a52f.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.514121+00:00"
+    },
+    {
+      "id": 4,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666483-2acb31.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.520303+00:00"
+    },
+    {
+      "id": 5,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666502-a61cce.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.528208+00:00"
+    },
+    {
+      "id": 6,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "",
+      "image": "/uploads/1793171666494-798cf5.webp",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:14:26.536294+00:00"
+    },
+    {
+      "id": 7,
+      "sellerId": 4,
+      "wasteType": "Metal",
+      "weight": 20.0,
+      "pricePerKg": 50.0,
+      "description": "reusable metal",
+      "location": "Mandya",
+      "image": "",
+      "status": "REMOVED",
+      "createdAt": "2026-10-28T07:15:01.635849+00:00"
+    },
+    {
+      "id": 8,
+      "sellerId": 4,
+      "wasteType": "Metal",
+      "weight": 20.0,
+      "pricePerKg": 50.0,
+      "description": "Reusable metal",
+      "location": "Mandya",
+      "image": "/uploads/1793172913860-f87bd5.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T07:35:13.866644+00:00"
+    },
+    {
+      "id": 9,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 15.0,
+      "pricePerKg": 30.0,
+      "description": "Recyclable waste bottels",
+      "location": "Madduru",
+      "image": "/uploads/1793199607473-e65e3d.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:00:07.478999+00:00"
+    },
+    {
+      "id": 10,
+      "sellerId": 4,
+      "wasteType": "Cardboard",
+      "weight": 5.0,
+      "pricePerKg": 12.0,
+      "description": "Cardboard Waste",
+      "location": "Mandya",
+      "image": "/uploads/1793200818091-8abfd8.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:20:18.100096+00:00"
+    },
+    {
+      "id": 11,
+      "sellerId": 4,
+      "wasteType": "Glass",
+      "weight": 0,
+      "pricePerKg": 10.0,
+      "description": "Glass Waste",
+      "location": "Mallavalli",
+      "image": "/uploads/1793200932576-821a0a.webp",
+      "status": "SOLD",
+      "createdAt": "2026-10-28T15:22:12.581916+00:00"
+    },
+    {
+      "id": 12,
+      "sellerId": 7,
+      "wasteType": "Plastic",
+      "weight": 30.0,
+      "pricePerKg": 30.0,
+      "description": "Plastic Bottels",
+      "location": "Manglore",
+      "image": "/uploads/1793201047312-d32dba.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:24:07.316359+00:00"
+    },
+    {
+      "id": 13,
+      "sellerId": 7,
+      "wasteType": "E-Waste",
+      "weight": 300.0,
+      "pricePerKg": 80.0,
+      "description": "E-Waste",
+      "location": "Manglore",
+      "image": "/uploads/1793201144462-f55838.jpg",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:25:44.468551+00:00"
+    },
+    {
+      "id": 14,
+      "sellerId": 7,
+      "wasteType": "Paper",
+      "weight": 19.0,
+      "pricePerKg": 15.0,
+      "description": "News Paper Waste",
+      "location": "Manglore",
+      "image": "/uploads/1793201261093-6d359a.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:27:41.095908+00:00"
+    },
+    {
+      "id": 15,
+      "sellerId": 4,
+      "wasteType": "Cardboard",
+      "weight": 20.0,
+      "pricePerKg": 12.0,
+      "description": "Cardboard Waste",
+      "location": "Mandy",
+      "image": "/uploads/1793201879662-42c13e.jpg",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-28T15:37:59.667106+00:00"
+    },
+    {
+      "id": 16,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 11.0,
+      "pricePerKg": 30.0,
+      "description": "Plastic Bottels",
+      "location": "Bidadi",
+      "image": "/uploads/1793245919687-0330cf.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-29T03:51:59.694192+00:00"
+    },
+    {
+      "id": 17,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 10.0,
+      "pricePerKg": 30.0,
+      "description": "",
+      "location": "bidadi",
+      "image": "/uploads/1793246178167-b57413.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-29T03:56:18.171802+00:00"
+    },
+    {
+      "id": 18,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 20.0,
+      "pricePerKg": 35.0,
+      "description": "Waste",
+      "location": "bidadi",
+      "image": "/uploads/1793265137935-e64f29.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-29T09:12:17.940621+00:00"
+    },
+    {
+      "id": 19,
+      "sellerId": 4,
+      "wasteType": "Plastic",
+      "weight": 40.0,
+      "pricePerKg": 30.0,
+      "description": "plastic mix",
+      "location": "bidadi",
+      "image": "/uploads/1795680815526-15adef.webp",
+      "status": "AVAILABLE",
+      "createdAt": "2026-11-26T08:13:35.544990+00:00"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "listingId": 8,
+      "buyerId": 6,
+      "sellerId": 4,
+      "quantity": 20.0,
+      "bidPricePerKg": 30.0,
+      "totalPrice": 600.0,
+      "status": "PENDING",
+      "createdAt": "2026-10-28T15:28:31.115010+00:00",
+      "item": {
+        "wasteType": "Metal",
+        "description": "Reusable metal",
+        "location": "Mandya",
+        "image": "/uploads/1793172913860-f87bd5.webp",
+        "listingPricePerKg": 50.0,
+        "listingWeight": 20.0
+      },
+      "history": [
+        {
+          "status": "PENDING",
+          "at": "2026-10-28T15:28:31.115010+00:00"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "listingId": 12,
+      "buyerId": 8,
+      "sellerId": 7,
+      "quantity": 30.0,
+      "bidPricePerKg": 30.0,
+      "totalPrice": 900.0,
+      "status": "PENDING",
+      "createdAt": "2026-10-28T15:29:41.314969+00:00",
+      "item": {
+        "wasteType": "Plastic",
+        "description": "Plastic Bottels",
+        "location": "Manglore",
+        "image": "/uploads/1793201047312-d32dba.webp",
+        "listingPricePerKg": 30.0,
+        "listingWeight": 30.0
+      },
+      "history": [
+        {
+          "status": "PENDING",
+          "at": "2026-10-28T15:29:41.314969+00:00"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "listingId": 11,
+      "buyerId": 8,
+      "sellerId": 4,
+      "quantity": 25.0,
+      "bidPricePerKg": 25.0,
+      "totalPrice": 625.0,
+      "status": "COMPLETED",
+      "createdAt": "2026-10-28T15:30:35.853766+00:00",
+      "item": {
+        "wasteType": "Glass",
+        "description": "Glass Waste",
+        "location": "Mallavalli",
+        "image": "/uploads/1793200932576-821a0a.webp",
+        "listingPricePerKg": 10.0,
+        "listingWeight": 25.0
+      },
+      "history": [
+        {
+          "status": "PENDING",
+          "at": "2026-10-28T15:30:35.853766+00:00"
+        },
+        {
+          "status": "ACCEPTED",
+          "at": "2026-10-28T15:31:57.262360+00:00"
+        },
+        {
+          "status": "COMPLETED",
+          "at": "2026-10-28T15:33:53.080869+00:00"
+        }
+      ],
+      "updatedAt": "2026-10-28T15:33:53.080869+00:00"
+    },
+    {
+      "id": 4,
+      "listingId": 17,
+      "buyerId": 8,
+      "sellerId": 4,
+      "quantity": 15.0,
+      "bidPricePerKg": 50.0,
+      "totalPrice": 750.0,
+      "status": "PENDING",
+      "createdAt": "2026-10-29T03:57:52.873895+00:00",
+      "item": {
+        "wasteType": "Plastic",
+        "description": "",
+        "location": "bidadi",
+        "image": "/uploads/1793246178167-b57413.webp",
+        "listingPricePerKg": 30.0,
+        "listingWeight": 20.0
+      },
+      "history": [
+        {
+          "status": "PENDING",
+          "at": "2026-10-29T03:57:52.873895+00:00"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "listingId": 18,
+      "buyerId": 8,
+      "sellerId": 4,
+      "quantity": 20.0,
+      "bidPricePerKg": 35.0,
+      "totalPrice": 700.0,
+      "status": "PENDING",
+      "createdAt": "2026-11-26T05:36:39.298740+00:00",
+      "item": {
+        "wasteType": "Plastic",
+        "description": "Waste",
+        "location": "bidadi",
+        "image": "/uploads/1793265137935-e64f29.webp",
+        "listingPricePerKg": 35.0,
+        "listingWeight": 20.0
+      },
+      "history": [
+        {
+          "status": "PENDING",
+          "at": "2026-11-26T05:36:39.300743+00:00"
+        }
+      ]
+    }
+  ],
+  "pickups": [],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 4,
+      "message": "chandu bid \u20b930.0/kg for 20.0 kg of Metal.",
+      "read": false,
+      "createdAt": "2026-10-28T15:28:31.115010+00:00"
+    },
+    {
+      "id": 2,
+      "userId": 7,
+      "message": "Ambika bid \u20b930.0/kg for 30.0 kg of Plastic.",
+      "read": false,
+      "createdAt": "2026-10-28T15:29:41.314969+00:00"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "message": "Ambika bid \u20b925.0/kg for 25.0 kg of Glass.",
+      "read": false,
+      "createdAt": "2026-10-28T15:30:35.853766+00:00"
+    },
+    {
+      "id": 4,
+      "userId": 8,
+      "message": "Your bid #3 was accepted.",
+      "read": false,
+      "createdAt": "2026-10-28T15:31:57.262360+00:00"
+    },
+    {
+      "id": 5,
+      "userId": 8,
+      "message": "Your bid #3 was completed.",
+      "read": false,
+      "createdAt": "2026-10-28T15:33:53.082973+00:00"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "message": "Ambika rated you 4/5 for order #3.",
+      "read": false,
+      "createdAt": "2026-10-28T15:35:41.821401+00:00"
+    },
+    {
+      "id": 7,
+      "userId": 4,
+      "message": "Ambika bid \u20b950.0/kg for 15.0 kg of Plastic.",
+      "read": false,
+      "createdAt": "2026-10-29T03:57:52.875443+00:00"
+    },
+    {
+      "id": 8,
+      "userId": 4,
+      "message": "Ambika bid \u20b935.0/kg for 20.0 kg of Plastic.",
+      "read": false,
+      "createdAt": "2026-11-26T05:36:39.302746+00:00"
+    }
+  ],
+  "feedback": [
+    {
+      "id": 1,
+      "orderId": 3,
+      "buyerId": 8,
+      "sellerId": 4,
+      "rating": 4,
+      "comment": "glass bottle's are in good conditions to recycle",
+      "createdAt": "2026-10-28T15:35:41.821401+00:00"
+    }
+  ]
+}

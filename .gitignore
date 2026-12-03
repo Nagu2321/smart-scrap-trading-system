@@ -1,0 +1,9 @@
+node_modules/
+build/
+backend/data/database.json
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env
+.venv/
+.venv312/
+__pycache__/
